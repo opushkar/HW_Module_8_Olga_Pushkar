@@ -1,0 +1,14 @@
+# Віртуальне оточення
+venv/
+.venv/
+ENV/
+
+# Тимчасові файли Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Налаштування IDE
+.idea/
+.vscode/
